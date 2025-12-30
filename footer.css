@@ -1,0 +1,19 @@
+.footer{
+    border: 1px solid black;
+    width: 100%;
+    display: flex;
+    margin-top: 400px;
+    background-color: black;
+}
+
+.footer-content{
+    color: white;
+    text-transform: capitalize;
+    margin: auto;
+}
+.footer22{
+    color: white;
+    text-transform: capitalize;
+    font-weight: 600;
+    margin: auto;
+}

@@ -1,0 +1,25 @@
+button{
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+.dropdown{
+    position: absolute;
+    display: inline-block;
+}
+.dropdown-content{
+    position: relative;
+    background-color: grey;
+    padding: 10px 15px;
+    margin: 5px 0px;
+    box-shadow: 0px 0px 5px;
+    color: white;
+    display: none;
+}
+.dropdown:hover .dropdown-content{
+    display: block;
+
+}
+
+

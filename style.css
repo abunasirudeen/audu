@@ -1,0 +1,193 @@
+ h1{                             
+    margin-left: 10px;
+    border-radius: 30px;
+   }
+ 
+    .first{
+          border: 1px solid darkslateblue;
+          /* width: vw; */
+          background: darkslateblue;
+          border-radius: 10px;
+        
+      
+    }
+ 
+    .second{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-left: 30px;
+        color: aliceblue;
+        margin-top: 25px;
+        
+ 
+    }
+ 
+    .thord{
+        font-size: 18px;
+        margin-left: 30px;
+        color: aliceblue;
+    }
+ 
+    p{
+      margin-left: 30px;
+      color: aliceblue;
+    } 
+ 
+    h2{
+      border: 1px solid;
+      width: 60px;
+    }
+ 
+    .jonather{
+            display: flex;
+            align-items: center;
+            margin-left: 27px;
+            margin-top: 27px;
+            
+    }
+ 
+    .another{
+            border: 1px solid;
+            background: darkslategray;
+              /* width: 300px; */
+              border-radius: 10px;
+              
+                           
+    }
+ 
+    .cental{
+          font-size: 27px;
+    }
+ 
+    .jeanette{
+           display: flex;
+           align-items: center;
+           margin-left: 27px;
+           margin-top: 27px;
+           
+ 
+    }
+ 
+    .happy{
+         border: 1px solid;
+         background: aliceblue;
+         width: 330px;
+         height: 350px;
+         border-radius: 10px;
+      
+    }
+ 
+    .black{
+         color: black;
+    }
+ 
+    .white{
+         color: black;
+         font-size: 30px;
+    }
+
+    h4{
+     margin-left: 27px;
+    }
+
+    .joy{
+     width: 730px;
+     height: 350px;
+     border: 1px solid;
+     background: black;
+     border-radius: 10px;
+     
+      
+
+    }
+
+    .thank{
+     display: flex;
+     align-items: center;
+     margin: 27px 27px;
+     color: aliceblue;
+     gap: 30px;
+     
+    }
+
+    .world{
+          border-radius: 30px;
+    }
+
+    .together{
+     font-size: 23px;
+    }
+
+    .round{
+          font-size: 17px;
+    }
+
+    .man{
+     /* width: 330px; */
+     /* height: 1000px; */
+     border: 1px solid;
+     background: aliceblue;
+     border-radius: 10px;
+     
+     
+
+    }
+
+    .was{
+      /* display: flex; */
+      align-items: center;
+      /* margin: 30px 30px; */
+      
+      
+      
+      
+    }
+
+    h6{
+      font-size: 15px;
+    }
+
+    .isa{
+      color: black;
+      font-size: 18px;
+      line-height: 30px;
+    }
+
+    .mahamud{
+      color: black;
+      font-size: 20px;
+    }
+    
+    .toll{
+       display: flex;
+       align-items: center;
+       /* width: 40vw; */
+       
+    }
+
+    .small{
+      display: flex;
+    }
+
+    .big{
+      display: flex;
+    }
+ 
+
+    @media screen  and (max-width: 750px){
+
+*{
+  background-color: blue;
+}
+    
+
+.toll{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* width: 40vw; */
+  
+}
+
+    }
